@@ -52,13 +52,14 @@
                 <a href="index.html">← Voltar ao Início</a>
                 <a href="pizza.html">Pizza</a>
                 <a href="xis.html">Xis</a>
-                <a href="porcoes.html">Porções & Hot Dogs</a>
+                <a href="porcoes.html">Porções</a>
+                <a href="hotdogs.html">Hot Dogs</a>
                 <a href="https://wa.me/5547999906218" target="_blank" rel="noopener noreferrer" class="button button-secondary">WhatsApp</a>
             </nav>
         </div>
     </header>
 
-    <main class="container">
+    <main class="container" data-order-page>
         <section class="section">
             <div class="section-header">
                 <p class="eyebrow">Bebidas</p>
@@ -223,6 +224,12 @@
                     Adicionar Bebidas ao Carrinho
                 </button>
             </div>
+
+            <section class="order-notes">
+                <label for="obs-bebidas">Observações para Bebidas</label>
+                <textarea id="obs-bebidas" placeholder="Ex: Bebidas bem geladas, sem gelo, etc."></textarea>
+                <button type="button" class="button button-secondary" style="margin-top: 0.5rem; padding: 0.6rem 1rem; font-size: 0.85rem;" id="add-obs-bebidas">Adicionar Observação</button>
+            </section>
         </section>
     </main>
 
@@ -305,6 +312,23 @@
                     }, 1500);
                 });
             }
+
+            document.getElementById('add-obs-bebidas').addEventListener('click', () => {
+                const textarea = document.getElementById('obs-bebidas');
+                const observation = textarea.value.trim();
+                if (!observation) {
+                    alert('Escreva uma observação!');
+                    return;
+                }
+
+                window.PizzariaCart.addItem({
+                    sku: `obs-bebidas-${Date.now()}`,
+                    name: `Observação: ${observation}`,
+                    price: 0,
+                    qty: 1
+                });
+                textarea.value = '';
+            });
         });
     </script>
 </body>

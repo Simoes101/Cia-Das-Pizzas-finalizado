@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hot Dogs | Cia das Pizzas</title>
+    <meta name="description" content="Hot dogs prensados salgados e doces com adicionais à escolha.">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="brand">
+                <span class="brand-name">Cia das Pizzas</span>
+                <p class="brand-copy">Pizza artesanal, crocância na medida e atendimento premium.</p>
+            </div>
+            <nav class="site-nav">
+                <a href="index.html">← Voltar ao Início</a>
+                <a href="pizza.html">Pizza</a>
+                <a href="xis.html">Xis</a>
+                <a href="porcoes.html">Porções</a>
+                <a href="hotdogs.html">Hot Dogs</a>
+                <a href="https://wa.me/5547999906218" target="_blank" rel="noopener noreferrer" class="button button-secondary">WhatsApp</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container" data-order-page>
+        <section class="section">
+            <div class="section-header">
+                <p class="eyebrow">16cm de Sabor</p>
+                <h2>Hot Dogs</h2>
+                <p>Opções salgadas e doces preparadas na hora.</p>
+            </div>
+            <div class="cardapio">
+                <article class="card porcao-card hotdog-card" data-name="Hot Tradicional" data-price="17.00">
+                    <h3>Hot Tradicional</h3><p class="price">R$ 17,00</p>
+                    <button class="button button-primary add-btn">Adicionar</button>
+                </article>
+                <article class="card porcao-card hotdog-card" data-name="Hot Bacon" data-price="18.00">
+                    <h3>Hot Bacon</h3><p class="price">R$ 18,00</p>
+                    <button class="button button-primary add-btn">Adicionar</button>
+                </article>
+                <article class="card porcao-card hotdog-card" data-name="Hot Frango" data-price="17.00">
+                    <h3>Hot Frango</h3><p class="price">R$ 17,00</p>
+                    <button class="button button-primary add-btn">Adicionar</button>
+                </article>
+                <article class="card porcao-card hotdog-card" data-name="Hot Costela" data-price="22.00">
+                    <h3>Hot Costela</h3><p class="price">R$ 22,00</p>
+                    <button class="button button-primary add-btn">Adicionar</button>
+                </article>
+                <article class="card porcao-card hotdog-card" data-name="Hot Calabresa" data-price="17.00">
+                    <h3>Hot Calabresa</h3><p class="price">R$ 17,00</p>
+                    <button class="button button-primary add-btn">Adicionar</button>
+                </article>
+                <article class="card porcao-card hotdog-card" data-name="Hot Linguiça" data-price="17.00">
+                    <h3>Hot Linguiça</h3><p class="price">R$ 17,00</p>
+                    <button class="button button-primary add-btn">Adicionar</button>
+                </article>
+                <article class="card porcao-card hotdog-card" data-name="Hot Prestígio" data-price="17.00">
+                    <h3>Hot Prestígio</h3><p class="price">R$ 17,00</p>
+                    <button class="button button-primary add-btn">Adicionar</button>
+                </article>
+                <article class="card porcao-card hotdog-card" data-name="Hot Sensação" data-price="17.00">
+                    <h3>Hot Sensação</h3><p class="price">R$ 17,00</p>
+                    <button class="button button-primary add-btn">Adicionar</button>
+                </article>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="section-header">
+                <p class="eyebrow">Turbine seu Hot Dog</p>
+                <h2>Adicionais</h2>
+            </div>
+            <div class="cardapio-extras">
+                <article class="card extra-card" data-name="Salsicha" data-price="3.00"><h3>Salsicha</h3><p class="price">R$ 3,00</p><button class="button button-primary add-extra-btn">Adicionar</button></article>
+                <article class="card extra-card" data-name="Bacon" data-price="5.00"><h3>Bacon</h3><p class="price">R$ 5,00</p><button class="button button-primary add-extra-btn">Adicionar</button></article>
+                <article class="card extra-card" data-name="Frango" data-price="4.00"><h3>Frango</h3><p class="price">R$ 4,00</p><button class="button button-primary add-extra-btn">Adicionar</button></article>
+                <article class="card extra-card" data-name="Calabresa" data-price="4.00"><h3>Calabresa</h3><p class="price">R$ 4,00</p><button class="button button-primary add-extra-btn">Adicionar</button></article>
+                <article class="card extra-card" data-name="Catupiry" data-price="3.00"><h3>Catupiry</h3><p class="price">R$ 3,00</p><button class="button button-primary add-extra-btn">Adicionar</button></article>
+                <article class="card extra-card" data-name="Cheddar" data-price="3.00"><h3>Cheddar</h3><p class="price">R$ 3,00</p><button class="button button-primary add-extra-btn">Adicionar</button></article>
+            </div>
+        </section>
+
+        <section class="order-notes">
+            <label for="obs-hotdogs">Observações para Hot Dogs</label>
+            <textarea id="obs-hotdogs" placeholder="Ex: Sem molho, bem prensado, etc."></textarea>
+            <button type="button" class="button button-secondary" style="margin-top: 0.5rem; padding: 0.6rem 1rem; font-size: 0.85rem;" id="add-obs-hotdogs">Adicionar Observação</button>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div><h4>Cia das Pizzas</h4><p>Balneário Camboriú / SC</p></div>
+            <div><p>WhatsApp</p><a href="https://wa.me/5547999906218" target="_blank" rel="noopener noreferrer">+55 47 99990-6218</a></div>
+        </div>
+        <p class="footer-note">&copy; 2026 Cia das Pizzas. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="bg-animation.js"></script>
+    <script src="cart.js"></script>
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        document.querySelectorAll('.hotdog-card .add-btn').forEach(button => {
+            button.addEventListener('click', event => {
+                const card = event.currentTarget.closest('.hotdog-card');
+                const name = card.dataset.name;
+                window.PizzariaCart.addItem({
+                    sku: `hotdog-${name.toLowerCase().replace(/\s+/g, '-')}`,
+                    name,
+                    price: parseFloat(card.dataset.price),
+                    qty: 1
+                });
+            });
+        });
+
+        document.querySelectorAll('.add-extra-btn').forEach(button => {
+            button.addEventListener('click', event => {
+                const card = event.currentTarget.closest('.extra-card');
+                const name = card.dataset.name;
+                window.PizzariaCart.addItem({
+                    sku: `extra-hotdog-${name.toLowerCase().replace(/\s+/g, '-')}`,
+                    name: `Adicional: ${name}`,
+                    price: parseFloat(card.dataset.price),
+                    qty: 1
+                });
+            });
+        });
+
+        document.getElementById('add-obs-hotdogs').addEventListener('click', () => {
+            const textarea = document.getElementById('obs-hotdogs');
+            const observation = textarea.value.trim();
+            if (!observation) {
+                alert('Escreva uma observação!');
+                return;
+            }
+            window.PizzariaCart.addItem({
+                sku: `obs-hotdogs-${Date.now()}`,
+                name: `Observação: ${observation}`,
+                price: 0,
+                qty: 1
+            });
+            textarea.value = '';
+        });
+    });
+    </script>
+</body>
+</html>

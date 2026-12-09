@@ -17,24 +17,19 @@
             <nav class="site-nav">
                 <a href="index.html">← Voltar ao Início</a>
                 <a href="xis.html">Xis</a>
-                <a href="porcoes.html">Porções & Hot Dogs</a>
+                <a href="porcoes.html">Porções</a>
+                <a href="hotdogs.html">Hot Dogs</a>
                 <a href="https://wa.me/5547999906218" target="_blank" rel="noopener noreferrer" class="button button-secondary">WhatsApp</a>
             </nav>
         </div>
     </header>
 
-    <main class="container">
+    <main class="container" data-order-page>
         <section class="section">
             <div class="section-header">
                 <p class="eyebrow">Massa Crocante & Recheio Generoso</p>
                 <h2>Pastéis Salgados</h2>
                 <p>Escolha o tamanho para ver o valor e adicionar ao seu pedido.</p>
-            </div>
-
-            <div style="margin-bottom: 1.5rem; background: rgba(196, 126, 58, 0.1); padding: 1rem; border-radius: 8px; border: 1px solid rgba(196, 126, 58, 0.3);">
-                <label style="display: block; color: #c47e3a; font-weight: 500; margin-bottom: 0.5rem;">Observações para Pastéis</label>
-                <textarea id="obs-pasteis" placeholder="Ex: Pastel bem crocante, sem cebola, etc." style="width: 100%; padding: 0.75rem; border: 1px solid rgba(196, 126, 58, 0.5); border-radius: 4px; background: rgba(15, 20, 22, 0.5); color: #e0ddd8; font-family: inherit; resize: vertical; min-height: 80px;"></textarea>
-                <button class="button button-secondary" style="margin-top: 0.5rem; padding: 0.6rem 1rem; font-size: 0.85rem;" id="add-obs-pasteis">Adicionar Observação</button>
             </div>
 
             <div class="cardapio">
@@ -241,6 +236,12 @@
                     <button class="button button-primary add-extra-btn">Adicionar</button>
                 </article>
             </div>
+        </section>
+
+        <section class="order-notes">
+            <label for="obs-pasteis">Observações para Pastéis</label>
+            <textarea id="obs-pasteis" placeholder="Ex: Pastel bem crocante, sem cebola, etc."></textarea>
+            <button class="button button-secondary" style="margin-top: 0.5rem; padding: 0.6rem 1rem; font-size: 0.85rem;" id="add-obs-pasteis">Adicionar Observação</button>
         </section>
     </main>
 

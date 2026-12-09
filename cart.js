@@ -101,24 +101,28 @@
         if (totalElement) totalElement.innerText = formatPrice(getTotal());
     }
 
-    function buildCartPanel() {
-        if (!document.body || document.getElementById('cart-panel')) return;
-        const panel = document.createElement('div');
-        panel.id = 'cart-panel';
-        panel.innerHTML = `
-          <button id="cart-toggle" aria-label="Abrir carrinho"><span id="cart-badge">0</span> Carrinho</button>
-          <div id="cart-drawer" class="hidden">
-            <header><strong>Seu carrinho</strong><button type="button" id="cart-close">×</button></header>
-            <div id="cart-items"></div>
-            <footer>
-              <div class="cart-total">Total: <span id="cart-total">R$ 0,00</span></div>
-              <div class="cart-actions">
-                <button type="button" id="cart-clear" class="button">Limpar</button>
-                <a id="cart-checkout" class="button button-primary" href="pagamento.html">Finalizar pedido</a>
-              </div>
-            </footer>
-          </div>`;
-        document.body.appendChild(panel);
+        function buildOrderSummary() {
+                const main = document.querySelector('main[data-order-page]');
+                if (!main || document.getElementById('order-summary')) return;
+
+                const summary = document.createElement('section');
+                summary.id = 'order-summary';
+                summary.className = 'order-summary section';
+                summary.innerHTML = `
+                    <div class="section-header">
+                        <p class="eyebrow">Seu pedido</p>
+                        <h2>Resumo do Pedido</h2>
+                    </div>
+                    <div id="cart-items" class="order-items" aria-live="polite"></div>
+                    <footer class="order-summary-footer">
+                        <strong>Total</strong>
+                        <span id="cart-total" class="price">R$ 0,00</span>
+                        <div class="cart-actions">
+                            <button type="button" id="cart-clear" class="button button-outline">Limpar carrinho</button>
+                            <a class="button button-primary" href="pagamento.html">Finalizar pedido</a>
+                        </div>
+                    </footer>`;
+                main.appendChild(summary);
     }
 
     function addSelectedProducts(button) {
@@ -175,13 +179,7 @@
     }
 
     function bindUI() {
-        buildCartPanel();
-        document.getElementById('cart-toggle')?.addEventListener('click', () => {
-            document.getElementById('cart-drawer')?.classList.toggle('hidden');
-        });
-        document.getElementById('cart-close')?.addEventListener('click', () => {
-            document.getElementById('cart-drawer')?.classList.add('hidden');
-        });
+        buildOrderSummary();
         document.getElementById('cart-clear')?.addEventListener('click', () => {
             if (confirm('Limpar o carrinho?')) clearCart();
         });

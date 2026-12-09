@@ -74,9 +74,6 @@
             accent-color: #c47e3a;
         }
         .summary-bar {
-            position: sticky;
-            bottom: 1rem;
-            z-index: 100;
             background: #111719;
             border: 2px solid #c47e3a;
             border-radius: 10px;
@@ -101,13 +98,14 @@
             <nav class="site-nav">
                 <a href="index.html">← Voltar ao Início</a>
                 <a href="xis.html">Xis</a>
-                <a href="porcoes.html">Porções & Hot Dogs</a>
+                <a href="porcoes.html">Porções</a>
+                <a href="hotdogs.html">Hot Dogs</a>
                 <a href="https://wa.me/5547999906218" target="_blank" rel="noopener noreferrer" class="button button-secondary">WhatsApp</a>
             </nav>
         </div>
     </header>
 
-    <main class="container">
+    <main class="container" data-order-page>
         <section class="section">
             <div class="section-header">
                 <p class="eyebrow">Monte sua Pizza</p>
@@ -149,10 +147,6 @@
                 </div>
             </div>
 
-            <div style="margin-bottom: 1.5rem; background: rgba(196, 126, 58, 0.1); padding: 1rem; border-radius: 8px; border: 1px solid rgba(196, 126, 58, 0.3);">
-                <label style="display: block; color: #c47e3a; font-weight: 500; margin-bottom: 0.5rem;">Observações para a Pizza</label>
-                <textarea id="obs-pizza" placeholder="Ex: Tirar cebola de um dos lados, borda bem assada, etc." style="width: 100%; padding: 0.75rem; border: 1px solid rgba(196, 126, 58, 0.5); border-radius: 4px; background: rgba(15, 20, 22, 0.5); color: #e0ddd8; font-family: inherit; resize: vertical; min-height: 60px;"></textarea>
-            </div>
         </section>
 
         <section class="section">
@@ -393,6 +387,11 @@
                     <p>Chocolate preto, morango e leite condensado.</p>
                 </article>
             </div>
+        </section>
+
+        <section class="order-notes">
+            <label for="obs-pizza">Observações para a Pizza</label>
+            <textarea id="obs-pizza" placeholder="Ex: Tirar cebola de um dos lados, borda bem assada, etc."></textarea>
         </section>
 
         <div class="summary-bar">
